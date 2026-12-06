@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="german">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;1,300;1,500&family=Forum&family=Ruslan+Display&family=Playfair+Display:ital,wght@1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <noscript>
+    <style>
+      .gate { 
+        display: none;
+       }
+      .stage:not(.is-playing) * { animation-play-state: running !important; }
+      .controls { display: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <main class="stage" id="stage">
+    <div class="snow snow-a"></div>
+    <div class="snow snow-b"></div>
+    <div class="spires"></div>
+
+    <header class="title">
+      <h1>Engel</h1>
+      <p>Rammstein</p>
+    </header>
+
+    <div class="bat-track bat-one"><div class="bat"></div></div>
+    <div class="bat-track bat-two"><div class="bat"></div></div>
+
+    
+    <section class="arch" aria-label="lyrics">
+      <svg class="tracery" viewBox="0 0 400 300" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M28 300V150Q28 70 90 24Q152 70 152 150V300"/>
+          <path d="M124 300V150Q124 70 200 12Q276 70 276 150V300"/>
+          <path d="M248 300V150Q248 70 310 24Q372 70 372 150V300"/>
+        </g>
+      </svg>
+
+      <div class="glow"></div>
+      <div class="rose"></div><br/><br/>
+
+      <div class="stanza" verse-block>
+        <p class="line l1">Wer zu Lebzeit gut auf Erden</p>
+        <p class="line l2">Wird nach dem Tod ein Engel werden</p>
+        <p class="line l3">Den Blick gen Himmel fragst du dann</p>
+        <p class="line l4">Warum man sie nicht sehen kann</p>
+      </div>
+
+      <div class="refrain-trio">
+        <p class="line l5">Erst, wenn die Wolken schlafen geh'n</p>
+        <p class="line l6">Kann man uns am Himmel seh'n</p>
+        <p class="line l7">Wir haben Angst und sind allein</p>
+        <p class="line l8">Gott weiß, ich will kein Engel sein</p>
+        <p class="line l9">Gott weiß, ich will kein Engel sein</p>
+        <p class="line l10">Gott weiß, ich will kein Engel sein</p>
+      </div class="refrain-trio">
+
+      <div class="ripple r1"></div>
+      <div class="ripple r2"></div>
+      <div class="ripple r3"></div>
+    </section>
+
+    <div class="controls">
+      <button type="button" id="pause-btn">Pause</button>
+      <button type="button" id="sound-btn">Sound: on</button>
+    </div>
+
+    <div class="gate" id="gate">
+      <h2>Engel</h2>
+      <p>With sound. Please put on your headphones.</p>
+      <button type="button" id="enter-btn">Welcome</button>
+    </div>
+
+    <audio id="song" src="Music/engel.mp3" loop preload="auto"></audio>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
